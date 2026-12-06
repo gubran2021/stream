@@ -769,6 +769,12 @@ https://5a3ed7a72ed4b.streamlock.net/zagrostv/SMIL:myStream.smil/playlist.m3u8
 https://fl1002.bozztv.com/gf-zarintv/index.m3u8
 
 #EXTM3U x-tvg-url="https://epg.kanya.io/us/guide.xml.gz"
+#EXTINF:-1 tvg-id="AsharqDiscovery.sa@SD" tvg-logo="https://i.imgur.com/Czxi7yk.png" group-title="الوثائقية",Asharq Discovery (1080p)
+https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="Asharqالوثائقية.sa@SD" tvg-logo="https://i.imgur.com/v6VsFEt.png" group-title="الوثائقية",Asharq الوثائقية (1080p)
+https://svs.itworkscdn.net/asharqالوثائقيةlive/asharqالوثائقية.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="AlJazeeraالوثائقية.qa@SD" tvg-logo="https://i.imgur.com/5dNJlLo.png" group-title="الوثائقية",Al Jazeera الوثائقية (1080p) [Geo-blocked]
+https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8
 #EXTINF:-1 tvg-id="30ALoomeredTV.us@SD" tvg-logo="https://cbs12.com/resources/media/0c1ecad8-fb09-4bb2-beaa-fc561dfe624a-small21x9_LoomerStill.jpg?1603419052801" group-title="الوثائقية",30A Loomered TV
 https://30a-tv.com/loomer.m3u8
 #EXTINF:-1 tvg-id="365daysTV.ru@SD" tvg-logo="https://i.imgur.com/NfnAiTR.png" group-title="الوثائقية",365 days TV (576p)
@@ -777,8 +783,6 @@ http://stream.mcquack.net/70/index.m3u8
 https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
 #EXTINF:-1 tvg-id="AlArabiyaPrograms.ae@SD" tvg-logo="https://i.imgur.com/Hoc3cfO.png" group-title="الوثائقية",Al Arabiya Programs (1280p)
 https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="AlJazeeraالوثائقية.qa@SD" tvg-logo="https://i.imgur.com/5dNJlLo.png" group-title="الوثائقية",Al Jazeera الوثائقية (1080p) [Geo-blocked]
-https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8
 #EXTINF:-1 tvg-id="AlternaTV.ar@SD" tvg-logo="https://tv.alterna.ar/alternatv.png" group-title="الوثائقية",AlternaTV (720p) 
 https://tv.alterna.ar/web/live.m3u8
 #EXTINF:-1 tvg-id="AmericanHeroesChannel.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png" group-title="الوثائقية",American Heroes Channel (720p)
@@ -795,10 +799,6 @@ https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
 https://jmp2.uk/plu-5f984f4a09e92d0007d74647.m3u8
 #EXTINF:-1 tvg-id="Arsenal.ru@SD" tvg-logo="https://i.imgur.com/DBpVeb0.png" group-title="الوثائقية",Arsenal (576p)
 https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="AsharqDiscovery.sa@SD" tvg-logo="https://i.imgur.com/Czxi7yk.png" group-title="الوثائقية",Asharq Discovery (1080p)
-https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
-#EXTINF:-1 tvg-id="Asharqالوثائقية.sa@SD" tvg-logo="https://i.imgur.com/v6VsFEt.png" group-title="الوثائقية",Asharq الوثائقية (1080p)
-https://svs.itworkscdn.net/asharqالوثائقيةlive/asharqالوثائقية.smil/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="Atlas.us@SD" tvg-logo="https://whiplash.cc/assets/img/channels/atlas.png" group-title="الوثائقية",Atlas (480p)
 https://cdn.whiplash.cc/whiplash-atlas/index.m3u8
 #EXTINF:-1 tvg-id="AutenticHistory.de@SD" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentichistory_white.png" group-title="الوثائقية",Autentic History (1080p)
