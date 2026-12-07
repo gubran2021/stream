@@ -111,13 +111,13 @@ http://82.212.74.98:8000/live/7815.m3u8
 #EXTINF:-1 tvg-id="AlAqsaTV.ps@SD" tvg-logo="https://i.imgur.com/Z2rfrQ8.png" group-title="دراما",Al Aqsa Channel  
 http://167.172.161.13/hls/feedspare/6udfi7v8a3eof6nlps6e9ovfrs65c7l7.m3u8
 #EXTINF:-1 tvg-id="Alarabiya.ae@SD" tvg-logo="https://i.imgur.com/NXFkYFj.png" group-title="الأخبار",Al Arabiya 
-https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
+https://av.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlHadath.sa@SD" tvg-logo="https://i.imgur.com/De4SEWE.png" group-title="الأخبار",Al Arabiya Al Hadath  
 https://av.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlArabiyaالإقتصاد.ae@SD" tvg-logo="https://i.postimg.cc/85MKQbwQ/alarabiyaالإقتصاد.png" group-title="الإقتصاد",Al Arabiya الإقتصاد 
-https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8
+https://av.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlArabiyaPrograms.ae@SD" tvg-logo="https://i.imgur.com/Hoc3cfO.png" group-title="الأخبار",Al Arabiya Programs 
-https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8
+https://av.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlArabyTV.qa@SD" tvg-logo="https://i.imgur.com/YMqWEe4.png" group-title="الأخبار",Al Araby TV 
 https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="AlArabyTV2.qa@SD" tvg-logo="https://i.imgur.com/Gp5mNea.png" group-title="الأخبار",Al Araby TV 2 
